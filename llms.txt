@@ -1,0 +1,14 @@
+# chaos-kit
+
+> Deterministic fault injection for Rust tests: latency, errors, partitions, and resource starvation with seeded scheduling. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [chaos-kit](https://docs.rs/chaos-kit): v0.1.2, Deterministic fault injection for Rust tests: latency, errors, partitions, and resource starvation with seeded scheduling
+
+## Docs
+
+- [chaos-kit site](https://chaos-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/chaos-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
