@@ -60,10 +60,6 @@ criteria = "safe-to-run"
 notes = "Dev-only via the axum test graph; no certification for 1.12.1 yet."
 
 [[exemptions.chaos-kit]]
-version = "0.1.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.chaos-kit]]
 version = "0.1.2"
 criteria = "safe-to-deploy"
 
@@ -107,15 +103,6 @@ criteria = "safe-to-run"
 version = "2.5.0"
 criteria = "safe-to-run"
 
-[[exemptions.futures-channel]]
-version = "0.3.34"
-criteria = "safe-to-run"
-notes = "Dev-only; no certification for 0.3.34 yet."
-
-[[exemptions.futures-core]]
-version = "0.3.34"
-criteria = "safe-to-deploy"
-
 [[exemptions.futures-task]]
 version = "0.3.34"
 criteria = "safe-to-deploy"
@@ -123,10 +110,6 @@ criteria = "safe-to-deploy"
 [[exemptions.futures-util]]
 version = "0.3.34"
 criteria = "safe-to-deploy"
-
-[[exemptions.getrandom]]
-version = "0.4.3"
-criteria = "safe-to-run"
 
 [[exemptions.half]]
 version = "2.7.1"
@@ -202,10 +185,6 @@ version = "1.21.4"
 criteria = "safe-to-deploy"
 
 [[exemptions.pin-project-lite]]
-version = "0.2.17"
-criteria = "safe-to-deploy"
-
-[[exemptions.pin-project-lite]]
 version = "0.2.19"
 criteria = "safe-to-deploy"
 
@@ -275,15 +254,7 @@ criteria = "safe-to-run"
 notes = "Dev-only via the axum test graph."
 
 [[exemptions.serde]]
-version = "1.0.229"
-criteria = "safe-to-run"
-
-[[exemptions.serde]]
 version = "1.0.230"
-criteria = "safe-to-run"
-
-[[exemptions.serde_core]]
-version = "1.0.229"
 criteria = "safe-to-run"
 
 [[exemptions.serde_core]]
@@ -291,15 +262,7 @@ version = "1.0.230"
 criteria = "safe-to-run"
 
 [[exemptions.serde_derive]]
-version = "1.0.229"
-criteria = "safe-to-run"
-
-[[exemptions.serde_derive]]
 version = "1.0.230"
-criteria = "safe-to-run"
-
-[[exemptions.serde_json]]
-version = "1.0.151"
 criteria = "safe-to-run"
 
 [[exemptions.serde_json]]
@@ -333,15 +296,6 @@ criteria = "safe-to-run"
 version = "3.0.5"
 criteria = "safe-to-deploy"
 
-[[exemptions.sync_wrapper]]
-version = "1.0.2"
-criteria = "safe-to-deploy"
-notes = "Runtime dep via tower; also dev-only via axum."
-
-[[exemptions.tokio]]
-version = "1.53.1"
-criteria = "safe-to-deploy"
-
 [[exemptions.tokio]]
 version = "1.54.2"
 criteria = "safe-to-deploy"
@@ -366,11 +320,6 @@ criteria = "safe-to-deploy"
 version = "0.1.44"
 criteria = "safe-to-deploy"
 notes = "Runtime dep; no certification for 0.1.44 yet."
-
-[[exemptions.tracing-core]]
-version = "0.1.36"
-criteria = "safe-to-deploy"
-notes = "Runtime dep; no certification for 0.1.36 yet."
 
 [[exemptions.unicode-ident]]
 version = "1.0.24"
