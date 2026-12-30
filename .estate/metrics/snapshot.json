@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-29T05:03:45Z",
-    "commit": "8aa7403",
+    "collected_at": "2026-12-30T05:07:26Z",
+    "commit": "a665b33",
     "families": {
       "bench": {
         "data": {
@@ -11,14 +11,14 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-29T05:03:44Z",
+        "updated_at": "2026-12-30T05:07:24Z",
         "ver": 1
       },
       "cargo": {
         "data": {
           "crate": "chaos-kit",
-          "downloads": 761,
-          "downloads_recent": 724,
+          "downloads": 789,
+          "downloads_recent": 752,
           "source": "https://crates.io/crates/chaos-kit",
           "status": "ok",
           "version_local": "0.1.2",
@@ -27,7 +27,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-29T05:03:40Z",
+        "updated_at": "2026-12-30T05:07:19Z",
         "ver": 1
       },
       "ci": {
@@ -36,17 +36,17 @@
             "at": "2026-12-15T21:59:30Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.551,
+          "pass_rate": 0.538,
           "repo": "WyattAu/chaos-kit",
-          "runs_completed": 49,
-          "runs_success": 27,
+          "runs_completed": 52,
+          "runs_success": 28,
           "source": "https://github.com/WyattAu/chaos-kit/actions",
           "status": "ok",
           "window_days": 30
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-29T05:03:42Z",
+        "updated_at": "2026-12-30T05:07:21Z",
         "ver": 1
       },
       "code": {
@@ -63,7 +63,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-29T05:03:43Z",
+        "updated_at": "2026-12-30T05:07:23Z",
         "ver": 1
       },
       "competitors": {
@@ -72,7 +72,7 @@
             {
               "crate": "chaos-kit",
               "direct_deps": 3,
-              "downloads": 761,
+              "downloads": 789,
               "github": "WyattAu/chaos-kit",
               "license": "Apache-2.0",
               "msrv": "n/a",
@@ -89,7 +89,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-29T05:03:44Z",
+        "updated_at": "2026-12-30T05:07:24Z",
         "ver": 1
       },
       "docs": {
@@ -103,12 +103,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-29T05:03:44Z",
+        "updated_at": "2026-12-30T05:07:24Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 17,
+          "commits_90d": 18,
           "contributors": 3,
           "last_commit_age_days": 1,
           "source": "git log/shortlog/tag",
@@ -117,7 +117,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-29T05:03:44Z",
+        "updated_at": "2026-12-30T05:07:24Z",
         "ver": 1
       },
       "graph": {
@@ -144,7 +144,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-29T05:03:44Z",
+        "updated_at": "2026-12-30T05:07:24Z",
         "ver": 1
       },
       "platform": {
@@ -163,7 +163,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-29T05:03:43Z",
+        "updated_at": "2026-12-30T05:07:23Z",
         "ver": 1
       },
       "progress": {
@@ -179,7 +179,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.progress",
-        "updated_at": "2026-12-29T05:03:44Z",
+        "updated_at": "2026-12-30T05:07:24Z",
         "ver": 1
       },
       "secrets": {
@@ -191,7 +191,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.secrets",
-        "updated_at": "2026-12-29T05:03:44Z",
+        "updated_at": "2026-12-30T05:07:25Z",
         "ver": 1
       },
       "security": {
@@ -199,11 +199,13 @@
           "advisories": [],
           "advisories_open": 0,
           "source": "cargo audit (chaos-kit)",
-          "status": "ok"
+          "status": "ok",
+          "vulns": 0,
+          "warnings": 0
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-29T05:03:43Z",
+        "updated_at": "2026-12-30T05:07:23Z",
         "ver": 1
       },
       "size": {
@@ -213,7 +215,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-29T05:03:44Z",
+        "updated_at": "2026-12-30T05:07:24Z",
         "ver": 1
       }
     },
@@ -302,7 +304,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/chaos-kit",
         "unit": "count",
-        "value": 761
+        "value": 789
       },
       {
         "label": "measured",
@@ -316,19 +318,33 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/chaos-kit/actions",
         "unit": "ratio",
-        "value": 0.551
+        "value": 0.538
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/chaos-kit/actions",
         "unit": "count",
-        "value": 49
+        "value": 52
       },
       {
         "label": "measured",
         "name": "security.advisories.open",
-        "source": "cargo audit",
+        "source": "cargo audit (chaos-kit)",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "security.vulns",
+        "source": "cargo audit (chaos-kit)",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "security.warnings",
+        "source": "cargo audit (chaos-kit)",
         "unit": "count",
         "value": 0
       },
@@ -422,6 +438,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-29T05:03:45Z",
+  "updated_at": "2026-12-30T05:07:26Z",
   "ver": 1
 }
