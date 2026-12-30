@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-30T05:07:26Z",
-    "commit": "a665b33",
+    "collected_at": "2026-12-30T18:50:15Z",
+    "commit": "9f15413",
     "families": {
       "bench": {
         "data": {
@@ -11,14 +11,14 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-30T05:07:24Z",
+        "updated_at": "2026-12-30T18:50:14Z",
         "ver": 1
       },
       "cargo": {
         "data": {
           "crate": "chaos-kit",
-          "downloads": 789,
-          "downloads_recent": 752,
+          "downloads": 791,
+          "downloads_recent": 754,
           "source": "https://crates.io/crates/chaos-kit",
           "status": "ok",
           "version_local": "0.1.2",
@@ -27,7 +27,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-30T05:07:19Z",
+        "updated_at": "2026-12-30T18:50:10Z",
         "ver": 1
       },
       "ci": {
@@ -36,9 +36,9 @@
             "at": "2026-12-15T21:59:30Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.538,
+          "pass_rate": 0.549,
           "repo": "WyattAu/chaos-kit",
-          "runs_completed": 52,
+          "runs_completed": 51,
           "runs_success": 28,
           "source": "https://github.com/WyattAu/chaos-kit/actions",
           "status": "ok",
@@ -46,7 +46,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-30T05:07:21Z",
+        "updated_at": "2026-12-30T18:50:12Z",
         "ver": 1
       },
       "code": {
@@ -63,7 +63,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-30T05:07:23Z",
+        "updated_at": "2026-12-30T18:50:13Z",
         "ver": 1
       },
       "competitors": {
@@ -72,7 +72,7 @@
             {
               "crate": "chaos-kit",
               "direct_deps": 3,
-              "downloads": 789,
+              "downloads": 791,
               "github": "WyattAu/chaos-kit",
               "license": "Apache-2.0",
               "msrv": "n/a",
@@ -89,7 +89,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-30T05:07:24Z",
+        "updated_at": "2026-12-30T18:50:14Z",
         "ver": 1
       },
       "docs": {
@@ -103,21 +103,21 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-30T05:07:24Z",
+        "updated_at": "2026-12-30T18:50:14Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 18,
+          "commits_90d": 19,
           "contributors": 3,
-          "last_commit_age_days": 1,
+          "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
           "status": "ok",
           "tags": 1
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-30T05:07:24Z",
+        "updated_at": "2026-12-30T18:50:14Z",
         "ver": 1
       },
       "graph": {
@@ -144,7 +144,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-30T05:07:24Z",
+        "updated_at": "2026-12-30T18:50:14Z",
         "ver": 1
       },
       "platform": {
@@ -163,7 +163,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-30T05:07:23Z",
+        "updated_at": "2026-12-30T18:50:13Z",
         "ver": 1
       },
       "progress": {
@@ -179,7 +179,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.progress",
-        "updated_at": "2026-12-30T05:07:24Z",
+        "updated_at": "2026-12-30T18:50:14Z",
         "ver": 1
       },
       "secrets": {
@@ -191,7 +191,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.secrets",
-        "updated_at": "2026-12-30T05:07:25Z",
+        "updated_at": "2026-12-30T18:50:14Z",
         "ver": 1
       },
       "security": {
@@ -205,7 +205,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-30T05:07:23Z",
+        "updated_at": "2026-12-30T18:50:13Z",
         "ver": 1
       },
       "size": {
@@ -215,7 +215,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-30T05:07:24Z",
+        "updated_at": "2026-12-30T18:50:14Z",
         "ver": 1
       }
     },
@@ -304,7 +304,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/chaos-kit",
         "unit": "count",
-        "value": 789
+        "value": 791
       },
       {
         "label": "measured",
@@ -318,14 +318,14 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/chaos-kit/actions",
         "unit": "ratio",
-        "value": 0.538
+        "value": 0.549
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/chaos-kit/actions",
         "unit": "count",
-        "value": 52
+        "value": 51
       },
       {
         "label": "measured",
@@ -438,6 +438,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-30T05:07:26Z",
+  "updated_at": "2026-12-30T18:50:15Z",
   "ver": 1
 }

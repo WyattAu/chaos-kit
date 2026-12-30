@@ -32,10 +32,10 @@ every run, on every machine.
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
 <tr><td>cargo.version.published</td><td>0.1.2</td><td></td></tr>
-<tr><td>downloads</td><td>789</td><td><sub>↑</sub></td></tr>
+<tr><td>downloads</td><td>791</td><td><sub>↑</sub></td></tr>
 <tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
-<tr><td>ci.pass_rate.30d</td><td>53.8 %</td><td><sub>↑</sub></td></tr>
-<tr><td>ci.runs_completed.30d</td><td>52</td><td><sub>↑</sub></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>54.9 %</td><td><sub>↑</sub></td></tr>
+<tr><td>ci.runs_completed.30d</td><td>51</td><td><sub>↑</sub></td></tr>
 <tr><td>security.advisories.open</td><td>0</td><td><sub>=</sub></td></tr>
 <tr><td>advisories vulns</td><td>0</td><td></td></tr>
 <tr><td>advisories warnings</td><td>0</td><td></td></tr>
@@ -69,7 +69,7 @@ every run, on every machine.
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| chaos-kit | 0.1.2 | 789 | 0 | 9 | n/a | 3 | false | false |
+| chaos-kit | 0.1.2 | 791 | 0 | 9 | n/a | 3 | false | false |
 </details>
 
 ```mermaid
@@ -94,7 +94,7 @@ xychart-beta
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| chaos-kit | 0.1.2 | 789 | 0 | 9 | n/a | 3 | false | false |
+| chaos-kit | 0.1.2 | 791 | 0 | 9 | n/a | 3 | false | false |
 </details>
 <!-- estate-metrics managed: end -->
 
